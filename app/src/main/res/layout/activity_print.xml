@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_main"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvMeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_sub"
+            android:textSize="12sp" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="份数" />
+
+        <EditText
+            android:id="@+id/etCopies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:maxLength="2"
+            android:text="1" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="纸张" />
+
+        <Spinner
+            android:id="@+id/spPaper"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/paper_sizes" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="方向" />
+
+        <Spinner
+            android:id="@+id/spOrientation"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/orientations" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="单双面" />
+
+        <Spinner
+            android:id="@+id/spSides"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/sides" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="页码范围（留空为全部，例如 1-3,5）" />
+
+        <EditText
+            android:id="@+id/etRange"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="留空为全部页"
+            android:inputType="text" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="页面筛选" />
+
+        <Spinner
+            android:id="@+id/spPageSet"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/page_sets" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="缩放" />
+
+        <Spinner
+            android:id="@+id/spScaling"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/scalings" />
+
+        <CheckBox
+            android:id="@+id/cbColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="彩色打印（黑白打印机无效）" />
+
+        <CheckBox
+            android:id="@+id/cbMirror"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="镜像打印" />
+
+        <CheckBox
+            android:id="@+id/cbManual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="手动双面（先打奇数页，把纸放回后再打偶数页）" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPrint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="开始打印"
+            android:textAllCaps="false"
+            android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnContinue"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="继续打印偶数页"
+            android:textAllCaps="false"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="12dp"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/text_sub"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
