@@ -74,7 +74,7 @@ class RecordsActivity : AppCompatActivity() {
         box.addView(sub)
         val b = MaterialButton(this)
         b.text = "按原参数重打"
-        b.textAllCaps = false
+        b.isAllCaps = false
         b.setOnClickListener { reprint(r) }
         box.addView(b)
         return box
