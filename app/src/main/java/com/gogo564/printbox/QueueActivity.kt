@@ -83,7 +83,7 @@ class QueueActivity : AppCompatActivity() {
         box.addView(t)
         val b = MaterialButton(this)
         b.text = "取消这个任务"
-        b.textAllCaps = false
+        b.isAllCaps = false
         b.setOnClickListener { cancel(j.jobId) }
         box.addView(b)
         return box
