@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">打印盒子</string>
+
+    <string name="title_settings">设置</string>
+    <string name="title_print">打印</string>
+    <string name="title_idcard">身份证打印</string>
+    <string name="title_queue">打印队列</string>
+    <string name="title_records">打印记录</string>
+
+    <string-array name="paper_sizes">
+        <item>A4</item>
+        <item>A5</item>
+        <item>Letter</item>
+    </string-array>
+
+    <string-array name="orientations">
+        <item>纵向</item>
+        <item>横向</item>
+    </string-array>
+
+    <string-array name="sides">
+        <item>单面</item>
+        <item>双面（长边翻转）</item>
+        <item>双面（短边翻转）</item>
+    </string-array>
+
+    <string-array name="page_sets">
+        <item>全部页</item>
+        <item>奇数页</item>
+        <item>偶数页</item>
+    </string-array>
+
+    <string-array name="scalings">
+        <item>适应页面</item>
+        <item>实际大小</item>
+    </string-array>
+</resources>
