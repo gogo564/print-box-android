@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.widget.EditText
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
@@ -75,6 +76,13 @@ class MainActivity : AppCompatActivity() {
         if (intent == null) return
         val uri: Uri? = when (intent.action) {
             Intent.ACTION_SEND -> IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
+            Intent.ACTION_SEND_MULTIPLE -> {
+                val list = IntentCompat.getParcelableArrayListExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
+                if (list != null && list.size > 1) {
+                    Toast.makeText(this, "已取第 1 个文件，其余请单独分享（身份证请用「身份证打印」）", Toast.LENGTH_LONG).show()
+                }
+                list?.firstOrNull()
+            }
             Intent.ACTION_VIEW -> intent.data
             else -> null
         }
