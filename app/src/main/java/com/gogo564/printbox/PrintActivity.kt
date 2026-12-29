@@ -182,7 +182,7 @@ class PrintActivity : AppCompatActivity() {
             if (!Files.isPdf(fileName, mime)) {
                 // 预转换可能还在跑，等它
                 if (preconvertJob != null) {
-                    stage("等待文档转换完成…")
+                    busy(true, "等待文档转换完成…")
                     preconvertJob?.join()
                 }
                 var out = convertedPdf
